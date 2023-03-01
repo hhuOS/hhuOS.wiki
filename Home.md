@@ -4,6 +4,12 @@
   <img src="https://user-images.githubusercontent.com/7222492/221920962-c8dc57e8-1d55-4849-b7e3-5b4d8fb4bd09.svg">
 </p>
 
+<p align="center">
+  <a href="https://github.com/hhuOS/hhuOS/actions/workflows/build.yml"><img src="https://github.com/hhuOS/hhuOS/actions/workflows/build.yml/badge.svg"></a>
+  <img src="https://img.shields.io/badge/C%2B%2B-17-blue.svg">
+  <img src="https://img.shields.io/badge/license-GPLv3-orange.svg">
+</p>
+
 ## Introduction
 
 hhuOS is a small operating system for the x86-architecture, build for teaching purposes. The main goal of this project is to show, how different aspects of operating systems theory can be implemented and linked together. The system is not aimed to be a fully featured operating system for daily use.
