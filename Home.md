@@ -1,4 +1,4 @@
-# Welcome to the hhuOS!
+# Welcome to hhuOS!
 
 <p align="center">
   <img src="https://user-images.githubusercontent.com/7222492/221920962-c8dc57e8-1d55-4849-b7e3-5b4d8fb4bd09.svg">
