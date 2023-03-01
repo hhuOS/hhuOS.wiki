@@ -1,5 +1,3 @@
-# Building hhuOS
-
 ## Install required dependencies
 
 hhuOS uses CMake with a GCC-toolchain as its build system. CMake 3.14 and GCC 7 or higher are required to build hhuOS. To install the required packages on Ubuntu 20.04 or newer, you can run the following command:
