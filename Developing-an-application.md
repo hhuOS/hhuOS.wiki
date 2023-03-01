@@ -71,3 +71,9 @@ See [Build and run hhuOS](https://github.com/hhuOS/hhuOS/wiki/Build-and-run-hhuO
 <p align="center">
   <img src="https://user-images.githubusercontent.com/7222492/222188959-1e85ea02-073a-4cac-b356-cddbb7eed367.png">
 </p>
+
+## Next steps
+
+hhuOS offers a rich user space library inside `src/lib/util/`, that your application can make use of. Additionally, there are lots of applications already included in `src/application/` that you may use as a base for your own application. For example, see `ant` for a simple graphical application or `dino` for a small game, which makes use of the game engine in `src/lib/util/game`. Note that for certain parts of the library you may need to add a dependency to `target_link_libraries()` inside your application's `CMakeLists.txt` (e.g `lib.user.game`).
+
+All applications must link against `lib.user.crt0` and `lib.user.base`, which automatically include `lib.user.async`, `lib.user.hardware`, `lib.user.io` and `lib.user.reflection`.
