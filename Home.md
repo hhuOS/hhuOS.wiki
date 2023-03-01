@@ -33,9 +33,14 @@ The operating system boots into a simple Unix-like shell, allowing the user to i
 ### Paging
 
 Paging is used to abstract from physical memory. This allows hhuOS to use a Higher half kernel and run each process in its own virtual address space. 
+
 <p align="center">
   <img src="https://user-images.githubusercontent.com/7222492/222152809-4807a24a-47bb-4e85-b6a5-0a2133ea9d33.svg">
 </p>
+
+### Processes
+
+Binary files (ELF) can be executed as processes and each process can start multiple concurrent threads. All currently running threads are scheduled by the kernel in a round-robin fashion, using preemptive scheduling.
 
 ### User space
 
