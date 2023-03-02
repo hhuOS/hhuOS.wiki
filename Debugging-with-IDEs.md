@@ -6,7 +6,7 @@ The hhuOS repository already includes configuration files for CLion, which shoul
 
 ### Build and run
 
-<img align="right" width="15%" src="https://user-images.githubusercontent.com/7222492/222381652-2381e2be-63cc-4830-b425-5179c41a3a2f.png"/>
+<a href="https://user-images.githubusercontent.com/7222492/222381652-2381e2be-63cc-4830-b425-5179c41a3a2f.png"><img align="right" width="15%" src="https://user-images.githubusercontent.com/7222492/222381652-2381e2be-63cc-4830-b425-5179c41a3a2f.png"/></a>
 
 After it has finished importing the project, CLion should have automatically configured build targets for each of the CMake subprojects. To build a bootable image, simply choose the `towboot` target (or `grub`, if you want to build a bootable GRUB ISO) and click the build button (looks like a hammer).
 
@@ -19,10 +19,10 @@ If you made changes to your code, you need to build the `towboot` (or `grub`) ta
 To configure the debugger, choose `Run` -> `Edit configurations` in the top menu and select the `qemu-gdb (UEFI)` (located inside `Remote GDB`) in the windows, that just opened. Make sure that *'target remote' args* is set to `localhost:1234` and *Symbol file* points to `cmake-build-debug/bin/system`.
 
 <p align="center">
-  <img src="https://user-images.githubusercontent.com/7222492/222386397-72633c74-d5ce-414d-b639-7fea5ea1d5cf.png" width=60%>
+  <a href="https://user-images.githubusercontent.com/7222492/222386397-72633c74-d5ce-414d-b639-7fea5ea1d5cf.png"><img src="https://user-images.githubusercontent.com/7222492/222386397-72633c74-d5ce-414d-b639-7fea5ea1d5cf.png" width=60%></a>
 </p>
 
-<img align="right" width="30%" src="https://user-images.githubusercontent.com/7222492/222387684-1d808c33-c9ad-4855-ac97-4a98377708d7.png"/>
+<a href="https://user-images.githubusercontent.com/7222492/222387684-1d808c33-c9ad-4855-ac97-4a98377708d7.png"><img align="right" width="30%" src="https://user-images.githubusercontent.com/7222492/222387684-1d808c33-c9ad-4855-ac97-4a98377708d7.png"/></a>
 
 Now click the `+`-sign below `Before launch` and choose `Run External Tool`. Add a new tool named `qemu-gdb (UEFI)` and let *Program* point to `run.sh` inside your project directory, *Arguments* to `--debug 1234` and *Working directory* to your project directory.
 
@@ -36,7 +36,7 @@ You can now run hhuOS with a debugger attached, by choosing the `qemu-gdb (UEFI)
 
 **Note: Debugging with Visual Studio Code seems to not work properly at the moment. We recommend using CLion until we have fixed our configuration files, if you run into problems.**
 
-<img align="right" width="30%" src="https://user-images.githubusercontent.com/7222492/222393405-70475fa6-13ec-4e8b-bfe2-26427a274218.png"/>
+<a href="https://user-images.githubusercontent.com/7222492/222393405-70475fa6-13ec-4e8b-bfe2-26427a274218.png"><img align="right" width="30%" src="https://user-images.githubusercontent.com/7222492/222393405-70475fa6-13ec-4e8b-bfe2-26427a274218.png"/></a>
 
 Before opening the hhuOS project folder in Visual Studio Code, make sure you have the `C/C++` and `CMakeTools` extensions installed. Depending on your use case, it might also be useful to install the `Hex Editor` and `x86 and x86_64 Assembly` extensions.
 
