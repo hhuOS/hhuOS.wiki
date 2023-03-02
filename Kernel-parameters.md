@@ -1,4 +1,4 @@
-hhuOS can be configured via kernel parameters, that are passed to the system by the bootloader. The parameters can be edited in `loader/towboot/towboot.tomls` or `loader/grub/boot/grub/grub.cfg`, depending on your build configuration.
+hhuOS can be configured via kernel parameters, that are passed to the system by the bootloader. The parameters can be edited in `loader/towboot/towboot.toml` or `loader/grub/boot/grub/grub.cfg`, depending on your build configuration.
 
 The following parameters are available:
 
