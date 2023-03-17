@@ -32,9 +32,10 @@ hhuOS implements the Multiboot standard, making it compatible with a wide range 
 
 The operating system boots into a simple Unix-like shell, allowing the user to interact with the filesystem and execute other programs. These include a variety of tools, known from other operating system (e.g. `ls`, `cat`, `echo`, etc.), as well as demos and games.
 
-<a href="https://user-images.githubusercontent.com/7222492/222155399-fb127db9-a0d7-40f2-a40e-5e4ad2020d77.png"><img width=33% src="https://user-images.githubusercontent.com/7222492/222155399-fb127db9-a0d7-40f2-a40e-5e4ad2020d77.png"></a>
-<a href="https://user-images.githubusercontent.com/7222492/222161601-4b0367cd-b080-4165-8c15-d1cf0b2d3b6b.png"><img width=33% src="https://user-images.githubusercontent.com/7222492/222161601-4b0367cd-b080-4165-8c15-d1cf0b2d3b6b.png"></a>
-<a href="https://user-images.githubusercontent.com/7222492/222161712-716619c8-3239-4526-99c5-6b300e27328f.png"><img width=33% src="https://user-images.githubusercontent.com/7222492/222161712-716619c8-3239-4526-99c5-6b300e27328f.png"></a>
+<a href="https://user-images.githubusercontent.com/7222492/222155399-fb127db9-a0d7-40f2-a40e-5e4ad2020d77.png"><img width=49% src="https://user-images.githubusercontent.com/7222492/222155399-fb127db9-a0d7-40f2-a40e-5e4ad2020d77.png"></a>
+<a href="https://user-images.githubusercontent.com/7222492/225919999-376e4f7e-0831-4be6-ab63-be743ccdb5e8.png"><img width=49% src="https://user-images.githubusercontent.com/7222492/225919999-376e4f7e-0831-4be6-ab63-be743ccdb5e8.png"></a>
+<a href="https://user-images.githubusercontent.com/7222492/222161601-4b0367cd-b080-4165-8c15-d1cf0b2d3b6b.png"><img width=49% src="https://user-images.githubusercontent.com/7222492/222161601-4b0367cd-b080-4165-8c15-d1cf0b2d3b6b.png"></a>
+<a href="https://user-images.githubusercontent.com/7222492/222161712-716619c8-3239-4526-99c5-6b300e27328f.png"><img width=49% src="https://user-images.githubusercontent.com/7222492/222161712-716619c8-3239-4526-99c5-6b300e27328f.png"></a>
 
 ### Paging
 
