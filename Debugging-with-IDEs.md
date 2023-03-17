@@ -8,15 +8,15 @@ The hhuOS repository already includes configuration files for CLion, which shoul
 
 <a href="https://user-images.githubusercontent.com/7222492/222381652-2381e2be-63cc-4830-b425-5179c41a3a2f.png"><img align="right" width="15%" src="https://user-images.githubusercontent.com/7222492/222381652-2381e2be-63cc-4830-b425-5179c41a3a2f.png"/></a>
 
-After it has finished importing the project, CLion should have automatically configured build targets for each of the CMake subprojects. To build a bootable image, simply choose the `towboot` target (or `grub`, if you want to build a bootable GRUB ISO) and click the build button (looks like a hammer).
+After it has finished importing the project, CLion should have automatically configured build targets for each of the CMake subprojects. To build a bootable image, simply choose the `towboot` target (or `limine`, if you want to use a bootable limine ISO) and click the build button (looks like a hammer).
 
-Build information and warning/erros will be shown ate the bottom. I all went well, you can now run hhuOS inside QEMU by choosing the `qemu (UEFI)` target (or `qemu (GRUB)`, if you chose `grub` before) and click the run button.
+Build information and warning/erros will be shown ate the bottom. I all went well, you can now run hhuOS inside QEMU by choosing the `qemu (UEFI)` target (or `qemu (BIOS)`, if you chose `limine` before) and click the run button.
 
-If you made changes to your code, you need to build the `towboot` (or `grub`) target again before running hhuOS. The first build might take a long time (up to a few minutes, depending on your hardware), but subsequential builds will only re-compile changed files and thus be much faster.
+If you made changes to your code, you need to build the `towboot` (or `limine`) target again before running hhuOS. The first build might take a long time (up to a few minutes, depending on your hardware), but subsequential builds will only re-compile changed files and thus be much faster.
 
 ### Debugging
 
-To configure the debugger, choose `Run` -> `Edit configurations` in the top menu and select the `qemu-gdb (UEFI)` (located inside `Remote GDB`) in the windows, that just opened. Make sure that *'target remote' args* is set to `localhost:1234` and *Symbol file* points to `cmake-build-debug/bin/system`.
+To configure the debugger, choose `Run` -> `Edit configurations` in the top menu and select the `qemu-gdb (UEFI)` ord `qemu-gdb (BIOS)` (located inside `Remote GDB`) in the window, that just opened. Make sure that *'target remote' args* is set to `localhost:1234` and *Symbol file* points to `cmake-build-debug/bin/system`.
 
 <p align="center">
   <a href="https://user-images.githubusercontent.com/7222492/222386397-72633c74-d5ce-414d-b639-7fea5ea1d5cf.png"><img src="https://user-images.githubusercontent.com/7222492/222386397-72633c74-d5ce-414d-b639-7fea5ea1d5cf.png" width=60%></a>
@@ -38,7 +38,7 @@ You can now run hhuOS with a debugger attached, by choosing the `qemu-gdb (UEFI)
 
 Before opening the hhuOS project folder in Visual Studio Code, make sure you have the `C/C++` and `CMakeTools` extensions installed. Depending on your use case, it might also be useful to install the `Hex Editor` and `x86 and x86_64 Assembly` extensions.
 
-After Visual Studio Code has imported the project, you should have a CMake menu on the left, listing all buildable targets. As with CLion, you can choose `towboot` or `grub` to build bootable images.
+After Visual Studio Code has imported the project, you should have a CMake menu on the left, listing all buildable targets. As with CLion, you can choose `towboot` or `limine` to build bootable images.
 
 To start a debugging session, simply execute the `qemu-gdb (UEFI)` or `qemu-gdb (BIOS)` task in the `Run and Debug` menu.
 If you get a warning message as in the picture, simply click `Debug Anyway` and make sure to enable `Remember my choice for this task`, so that it will not appear in future debugging sessions.
