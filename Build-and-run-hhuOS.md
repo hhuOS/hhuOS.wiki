@@ -3,7 +3,7 @@
 hhuOS uses CMake with a GCC-toolchain as its build system. CMake 3.14 and GCC 7 or higher are required to build hhuOS. To install the required packages on Ubuntu 20.04 or newer, you can run the following command:
 
 ```
-sudo apt install cmake make nasm gcc-multilib g++-multilib mtools dosfstools
+sudo apt install cmake make nasm gcc-multilib g++-multilib grub-pc-bin grub-efi-ia32-bin dosfstools mtools xorriso zstd unzip wget
 ```
 
 ## Initialize submodules
@@ -28,7 +28,7 @@ Be sure to install QEMU and the required packages to emulate x86-architectures v
 
 ## Advanced build parameters
 
-By default, `build.sh` builds a bootable image using the [towboot](https://github.com/hhuOS/towboot) bootloader, which only works on UEFI-systems. You can build a bootable ISO using the [GRUB](https://www.gnu.org/software/grub/) bootloader by passing the `--target grub` to the build script. GRUB works on UEFI-system, as well as older BIOS-based machines.
+By default, `build.sh` builds a bootable image using the [towboot](https://github.com/hhuOS/towboot) bootloader, which only works on UEFI-systems. You can build a bootable ISO using [limine](https://limine-bootloader.org/) or [GRUB](https://www.gnu.org/software/grub/) as bootloader by passing `--target limine` or `--target grub` to the build script. Both bootloaders work work on UEFI-systems, as well as older BIOS-based machines.
 
 If you want a build including debug symbols, pass `--type Debug` to the build script.
 
@@ -36,6 +36,6 @@ To clean all build files, run `./build.sh --clean`.
 
 ## Advanced run parameters
 
-By default, `run.sh` downloads the latest version of the [EDK II OVMF](https://github.com/tianocore/edk2/tree/master/OvmfPkg) firmware from the [Arch Linux Repositories](https://archlinux.org/packages/extra/any/edk2-ovmf/download) and configures QEMU to boot the towboot image. If you want to emulate a classic x86-BIOS, you can `--bios true` to the run script. To boot the GRUB iso, add the parameter `--file hhuOS.iso`.
+By default, `run.sh` downloads the latest version of the [EDK II OVMF](https://github.com/tianocore/edk2/tree/master/OvmfPkg) firmware from the [Arch Linux Repositories](https://archlinux.org/packages/extra/any/edk2-ovmf/download) and configures QEMU to boot the towboot image. If you want to emulate a classic x86-BIOS, you can `--bios true` to the run script. To boot a limine iso, add the parameter `--file hhuOS-limine.iso`.
 
 For better performance, we recommend using QEMU with KVM enabled. This can be achieved by passing `--machine pc-kvm` to the run script.
