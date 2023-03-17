@@ -26,7 +26,7 @@ To configure the debugger, choose `Run` -> `Edit configurations` in the top menu
 
 Now click the `+`-sign below `Before launch` and choose `Run External Tool`. Add a new tool named `qemu-gdb (UEFI)` and let *Program* point to `run.sh` inside your project directory, *Arguments* to `--debug 1234` and *Working directory* to your project directory.
 
-Repeat this procedure for `qemu-gdb (BIOS)`, but set *Arguments* to `--bios true --file hhuOS.iso --debug 1234`.
+Repeat this procedure for `qemu-gdb (BIOS)`, but set *Arguments* to `--bios true --file hhuOS-limine.iso --debug 1234`.
 
 You can now run hhuOS with a debugger attached, by choosing the `qemu-gdb (UEFI)` (or `qemu-gdb (BIOS)`) target and click the debugger symbol (looks like a bug).
 
