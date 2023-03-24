@@ -1,4 +1,4 @@
-hhuOS implements a minimal GDB stub, that allows debugging via a serial port. We tested remote debugging real hardware using a Serial-to-USB converter and a ThinkPad T61, that has a serial port on it's docking station. This article explains, how to start remote debugging with this setup, but should work for other (similar) configurations as well.
+hhuOS implements a minimal GDB stub, that allows debugging via a serial port. We tested remote debugging on real hardware using a Serial-to-USB converter and a ThinkPad T61, that has a serial port on it's docking station. This article explains, how to start remote debugging with this setup, but should work for other (similar) configurations as well.
 
 1. Connect the computer, that you want to run hhuOS on, to your debugging machine via a serial cable or USB converter.
 2. Start the IDE of your choice (CLion/VSCode). If your serial port does not show up `/dev/ttyUSB0`, you need to edit the `gdb (serial)` target in your IDE and replace `ttyUSB0` with the name of your serial port.
