@@ -51,7 +51,7 @@ Binary files (ELF) can be executed as processes and each process can start multi
 
 ### User space
 
-hhuOS makes use of x86 protection rings: The kernel itself runs in *Ring 0* with full priviliges, while applications are being executed in *Ring 3*. The kernel exposes functionality to user space application via system calls. Application developers can make use of a rich library, which offers multiple data structures, access to the filesystem, graphical functionality and the ability to send and receive data via an IPv4 network.
+hhuOS makes use of x86 protection rings: The kernel itself runs in *Ring 0* with full priviliges, while applications are being executed in *Ring 3*. The kernel exposes functionality to user space applications via system calls. Application developers can make use of a rich library, which offers multiple data structures, access to the filesystem, graphical functionality and the ability to send and receive data via an IPv4 network.
 
 ### Filesystem
 
