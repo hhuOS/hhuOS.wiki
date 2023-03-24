@@ -65,6 +65,6 @@ Storage devices are detected by the operating system during the boot process. Th
 
 ### Network
 
-The kernel implements a UDP/IP stack, which exposes a socket API to user space applications. Users can send and receive datagrams via UDP, or hook into the network stack at other levels (e.g. Ethernet or IPv4) to work with low-level protocols. IPv4 address may be assigned to and removed from devices via the `ip` command.
+The kernel implements a UDP/IP stack, which exposes a socket API to user space applications. Users can send and receive datagrams via UDP, or hook into the network stack at other levels (e.g. Ethernet or IPv4) to work with low-level protocols. IPv4 addresses may be assigned to and removed from devices via the `ip` command.
 
 The kernel also offers an interface for network drivers. Currently, a loopback device and the `Realtek RTL8139` are supported.
