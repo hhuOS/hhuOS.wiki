@@ -7,3 +7,8 @@ hhuOS is a teaching project at a university and as such, its main goal is to hel
 * Development of a driver for a Realtek RTL8139 network card in C++, [Alexander Hansen](https://github.com/pointbazaar), 2022
 * Development of a 2D game engine for an x86-based operating system, [Malte Sehmer](https://github.com/Malte2036), 2023
 * Interrupt Handling using the x86 APIC, [Christoph Urlacher](https://github.com/ChUrl), 2023
+* Development of a particle system for a 2D Game Engine [Abdulbasir Gümüs](https://github.com/abdulg59), 2023
+* Development of a basic 3D engine with software rendering [Richard Schweitzer](https://github.com/risch114), 2023
+* Development of an AHCI driver for an x86-based operating system [Manuel Angelescu](https://github.com/m8nu), 2024
+* Implementation of an Ethernet driver for NE2000 compatible PCI devices [Marcel Thiel](https://github.com/Spectranis), 2024
+* Development of an ATAPI driver for hhuOS [Moritz Riefer](https://github.com/MoritzRiefer), 2024
