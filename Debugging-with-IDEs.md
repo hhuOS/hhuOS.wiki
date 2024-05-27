@@ -41,5 +41,5 @@ Before opening the hhuOS project folder in Visual Studio Code, make sure you hav
 After Visual Studio Code has imported the project, you should have a CMake menu on the left, listing all buildable targets. As with CLion, you can choose `towboot` or `limine` to build bootable images.
 
 To start a debugging session, simply execute the `qemu-gdb (UEFI)` or `qemu-gdb (BIOS)` task in the `Run and Debug` menu.
-If you get a warning message as in the picture, simply click `Debug Anyway` and make sure to enable `Remember my choice for this task`, so that it will not appear in future debugging sessions.
+If you get a warning message as in the image below, simply click `Debug Anyway` and make sure to enable `Remember my choice for this task`, so that it will not appear in future debugging sessions.
 <a href="https://user-images.githubusercontent.com/7222492/225916476-636ee8ae-ddb2-4c7a-8300-a40dcfc9cc15.png"><img align="left" width="50%" src="https://user-images.githubusercontent.com/7222492/225916476-636ee8ae-ddb2-4c7a-8300-a40dcfc9cc15.png"/></a>
