@@ -16,7 +16,7 @@ If you made changes to your code, you need to build the `towboot` (or `limine`) 
 
 ### Debugging
 
-To configure the debugger, choose `Run` -> `Edit configurations` in the top menu and select the `qemu-gdb (UEFI)` ord `qemu-gdb (BIOS)` (located inside `Remote GDB`) in the window, that just opened. Make sure that *'target remote' args* is set to `localhost:1234` and *Symbol file* points to `cmake-build-debug/bin/system`.
+To configure the debugger, choose `Run` -> `Edit configurations` in the top menu and select the `qemu-gdb (UEFI)` or `qemu-gdb (BIOS)` (located inside `Remote GDB`) in the window, that just opened. Make sure that *'target remote' args* is set to `localhost:1234` and *Symbol file* points to `cmake-build-debug/bin/system`.
 
 <p align="center">
   <a href="https://user-images.githubusercontent.com/7222492/222386397-72633c74-d5ce-414d-b639-7fea5ea1d5cf.png"><img src="https://user-images.githubusercontent.com/7222492/222386397-72633c74-d5ce-414d-b639-7fea5ea1d5cf.png" width=60%></a>
