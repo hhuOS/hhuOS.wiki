@@ -10,7 +10,7 @@ The hhuOS repository already includes configuration files for CLion, which shoul
 
 After it has finished importing the project, CLion should have automatically configured build targets for each of the CMake subprojects. To build a bootable image, simply choose the `towboot` target (or `limine`, if you want to use a bootable limine ISO) and click the build button (looks like a hammer).
 
-Build information and warning/erros will be shown at the bottom. I all went well, you can now run hhuOS inside QEMU by choosing the `qemu (UEFI)` target (or `qemu (BIOS)`, if you chose `limine` before) and click the run button.
+Build information and warning/erros will be shown at the bottom. If all went well, you can now run hhuOS inside QEMU by choosing the `qemu (UEFI)` target (or `qemu (BIOS)`, if you chose `limine` before) and click the run button.
 
 If you made changes to your code, you need to build the `towboot` (or `limine`) target again before running hhuOS. The first build might take a long time (up to a few minutes, depending on your hardware), but subsequential builds will only re-compile changed files and thus be much faster.
 
