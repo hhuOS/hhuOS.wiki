@@ -2,9 +2,9 @@ See the README.md file for simple build and run instructions.
 
 ## Advanced build parameters
 
-By default, `build.sh` builds a bootable image using the [towboot](https://github.com/hhuOS/towboot) bootloader, which only works on UEFI-systems. You can build a bootable ISO using [limine](https://limine-bootloader.org/) or [GRUB](https://www.gnu.org/software/grub/) as bootloader by passing `--target limine` or `--target grub` to the build script. Both bootloaders work work on UEFI-systems, as well as older BIOS-based machines. If you want to use GRUB, make sure you have the packages `grub-pc-bin` and `grub-efi-ia32-bin` installed (on Ubuntu 22.04).
+By default, `build.sh` builds a bootable image using the [towboot](https://github.com/hhuOS/towboot) bootloader, which only works on UEFI-systems. You can build a bootable ISO image using [limine](https://limine-bootloader.org/) or [GRUB](https://www.gnu.org/software/grub/) as bootloader by passing `--target limine` or `--target grub` to the build script. Both bootloaders work on UEFI-systems, as well as older BIOS-based machines. If you want to use GRUB, make sure you have the packages `grub-pc-bin` and `grub-efi-ia32-bin` installed (on Ubuntu 24.04).
 
-If you want a build including debug symbols, pass `--type Debug` to the build script.
+If you want an unoptimized build including debug symbols, pass `--build-type Debug` to the build script.
 
 To clean all build files, run `./build.sh --clean`.
 
