@@ -1,30 +1,4 @@
-## Install required dependencies
-
-hhuOS uses CMake with a GCC-toolchain as its build system. CMake 3.14 and GCC 7 or higher are required to build hhuOS. To install the required packages on Ubuntu 22.04 or newer, you can run the following command:
-
-```
-sudo apt install cmake make nasm gcc-multilib g++-multilib python3 python3-distutils dosfstools mtools xorriso zstd unzip wget
-```
-
-## Initialize submodules
-
-The hhuOS repository uses submodules for some of its drivers. After cloning the repository, you need to initialize these submodules:
-
-```
-git submodule init
-git submodule update
-```
-
-## Build and run hhuOS
-
-To make building and running hhuOS easier, two scripts are included (`build.sh` and `run.sh`). To quickly test hhuOS using QEMU, you can run both scripts consecutively:
-
-```
-./build.sh
-./run.sh
-```
-
-Be sure to install QEMU and the required packages to emulate x86-architectures via QEMU, before executing `run.sh`
+See the README.md file for simple build and run instructions.
 
 ## Advanced build parameters
 
