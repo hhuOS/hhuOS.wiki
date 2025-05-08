@@ -30,7 +30,7 @@ set(SOURCE_FILES
 
 add_executable(${PROJECT_NAME} ${SOURCE_FILES})
 
-target_link_libraries(${PROJECT_NAME} lib.user.crt0 lib.user.base)
+target_link_libraries(${PROJECT_NAME} lib.user.runtime lib.user.base)
 ```
 
 Afterward, edit `cmake/application/CMakeLists.txt` and add the following line:
@@ -74,6 +74,8 @@ See [Build and run hhuOS](https://github.com/hhuOS/hhuOS/wiki/Build-and-run-hhuO
 
 ## Next steps
 
-hhuOS currently has no C/C++ standard library, but offers a rich user space library inside `src/lib/util/`, that your application can make use of. Additionally, there are lots of applications already included in `src/application/` that you may use as a base for your own application. For example, see `demo/ant` for a simple graphical application or `dino` and `bug` for simple games, making use of the game engine in `src/lib/util/game`. Note that for certain parts of the library you may need to add a dependency to `target_link_libraries()` inside your application's `CMakeLists.txt` (e.g `lib.user.game`).
+hhuOS offers a rich user space library inside `src/lib/util/`, that your application can make use of. Additionally, there are lots of applications already included in `src/application/` that you may use as a base for your own application. For example, see `demo/ant` for a simple graphical application or `dino` and `bug` for games, making use of the game engine in `src/lib/util/game`. Note that for certain parts of the library you may need to add a dependency to `target_link_libraries()` inside your application's `CMakeLists.txt` (e.g `lib.user.game`).
 
-All applications must link against `lib.user.crt0` and `lib.user.base`, which automatically include `lib.user.async`, `lib.user.hardware`, `lib.user.io` and `lib.user.reflection`.
+Furthermore, hhuOS has an ANSI C compatible standard library. Software with no further dependencies can easily be ported to hhuOS and some ported software is already available (e.g. Doom, Quake, or ClassiCube).
+
+All applications must link against `lib.user.runtime` and `lib.user.base`, which automatically include `lib.user.async`, `lib.user.hardware`, `lib.user.io` and `lib.user.reflection`.
