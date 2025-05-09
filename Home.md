@@ -32,10 +32,10 @@ hhuOS implements the Multiboot standard, making it compatible with a wide range 
 
 The operating system boots into a simple Unix-like shell, allowing the user to interact with the filesystem and execute other programs. These include a variety of tools, known from other operating system (e.g. `ls`, `cat`, `echo`, etc.), as well as demos and games.
 
-<a href="https://user-images.githubusercontent.com/7222492/222155399-fb127db9-a0d7-40f2-a40e-5e4ad2020d77.png"><img width=49% src="https://user-images.githubusercontent.com/7222492/222155399-fb127db9-a0d7-40f2-a40e-5e4ad2020d77.png"></a>
-<a href="https://user-images.githubusercontent.com/7222492/225919999-376e4f7e-0831-4be6-ab63-be743ccdb5e8.png"><img width=49% src="https://user-images.githubusercontent.com/7222492/225919999-376e4f7e-0831-4be6-ab63-be743ccdb5e8.png"></a>
-<a href="https://user-images.githubusercontent.com/7222492/222161601-4b0367cd-b080-4165-8c15-d1cf0b2d3b6b.png"><img width=49% src="https://user-images.githubusercontent.com/7222492/222161601-4b0367cd-b080-4165-8c15-d1cf0b2d3b6b.png"></a>
-<a href="https://user-images.githubusercontent.com/7222492/222161712-716619c8-3239-4526-99c5-6b300e27328f.png"><img width=49% src="https://user-images.githubusercontent.com/7222492/222161712-716619c8-3239-4526-99c5-6b300e27328f.png"></a>
+<a href="https://github.com/user-attachments/assets/7c0515fb-d9fe-4123-9447-bfcf5aa78b68"><img width=49% src="https://github.com/user-attachments/assets/7c0515fb-d9fe-4123-9447-bfcf5aa78b68"></a>
+<a href="https://github.com/user-attachments/assets/7b498d19-b87c-4da3-bb00-9ebe8a9b8b4b"><img width=49% src="https://github.com/user-attachments/assets/7b498d19-b87c-4da3-bb00-9ebe8a9b8b4b"></a>
+<a href="https://github.com/user-attachments/assets/6508a9f9-a666-4f60-aff5-ccf2016bdb7b"><img width=49% src="https://github.com/user-attachments/assets/6508a9f9-a666-4f60-aff5-ccf2016bdb7b"></a>
+<a href="https://github.com/user-attachments/assets/5254f64b-89a5-42c2-aedc-6ff0d16ddd05"><img width=49% src="https://github.com/user-attachments/assets/5254f64b-89a5-42c2-aedc-6ff0d16ddd05"></a>
 
 ### Paging
 
