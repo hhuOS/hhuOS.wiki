@@ -55,16 +55,16 @@ hhuOS makes use of x86 protection rings: The kernel itself runs in *Ring 0* with
 
 ### Filesystem
 
-hhuOS implements a virtual filesystem overlay, which supports mounting physical filesystems to a directory. Currently, only FAT-based filesystems are supported via [FatFs](http://elm-chan.org/fsw/ff/00index_e.html). It is also possible to mount TAR-archives as read-only filesystems. This way, we can ship applications and demo files via an initial ramdisk.
+hhuOS implements a virtual filesystem overlay, which supports mounting physical filesystems to a directory. Currently FAT-based filesystems are supported via [FatFs](http://elm-chan.org/fsw/ff/00index_e.html). It is also possible to mount TAR-archives and ISO9660 disks as read-only filesystems.
 
 Furthermore, device drivers may add special nodes to the virtual filesystem to expose device functionality. This way, communicating with a device/driver can be done exclusively via file operations.
 
 ### Storage
 
-Storage devices are detected by the operating system during the boot process. The storage driver interface is kept simple, allowing developers to focus on the hardware, instead of linking their code to the kernel. Currently, hhuOS includes drivers for IDE HDDs and Floppy disks.
+Storage devices are detected by the operating system during the boot process. The storage driver interface is kept simple, allowing developers to focus on the hardware, instead of linking their code to the kernel. Currently, hhuOS includes drivers for IDE, AHCI and Floppy disks.
 
 ### Network
 
 The kernel implements a UDP/IP stack, which exposes a socket API to user space applications. Users can send and receive datagrams via UDP, or hook into the network stack at other levels (e.g. Ethernet or IPv4) to work with low-level protocols. IPv4 addresses may be assigned to and removed from devices via the `ip` command.
 
-The kernel also offers an interface for network drivers. Currently, a loopback device and the `Realtek RTL8139` are supported.
+The kernel also offers an interface for network drivers. Currently, a loopback device and the `Realtek RTL8139` and `NE2000` network cards are supported.
