@@ -14,3 +14,4 @@ hhuOS is a teaching project at a university and as such, its main goal is to hel
 * Development of an HPET (High Precision Event Timer) driver for an x86-based operating system [Suratsch Hassan](https://github.com/Suratsch), 2024
 * Development of a C and POSIX standard interface for the operating system hhuOS [Tobias Fabian Oehme](https://github.com/ToboterXP), 2024
 * Enhancement of a game engine via OpenGL [Kevin Weber](https://github.com/TybaltK), 2025
+* Development of an audio mixer for the x86-based operating system hhuOS [Andreas Lüpertz](https://github.com/ANLU89), 2025
