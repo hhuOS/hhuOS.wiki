@@ -15,3 +15,4 @@ hhuOS is a teaching project at a university and as such, its main goal is to hel
 * Development of a C and POSIX standard interface for the operating system hhuOS [Tobias Fabian Oehme](https://github.com/ToboterXP), 2024
 * Enhancement of a game engine via OpenGL [Kevin Weber](https://github.com/TybaltK), 2025
 * Development of an audio mixer for the x86-based operating system hhuOS [Andreas Lüpertz](https://github.com/ANLU89), 2025
+* Development of a widget library for an x86-based operating system [Michael Zuchniewski](https://github.com/MichaelZuchi), 2025
